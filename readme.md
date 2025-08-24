@@ -12,6 +12,7 @@
 - cd chess
 ## Install dependencies
 - npm install
+- npm run start
 
 ## Run all tests
 - npm run test
